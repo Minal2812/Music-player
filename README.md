@@ -16,8 +16,6 @@ Developed as an internship project during Bachelor of Engineering in Computer Sc
 
 - HTML5
 - CSS3
-- Vanilla JavaScript (HTML5 Audio API)
-- Font Awesome icons
 
 ## Project Structure
 
